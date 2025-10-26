@@ -1,0 +1,4 @@
+# environment.yml
+name: torch-env
+
+# torch require 2.6 or higher

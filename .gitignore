@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.pyd
+.build/
+dist/
+.eggs/
+*.egg-info/
+
+# Envs
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.idea/
+# Jupyter
+.ipynb_checkpoints/
+
+# Mypy/Pyre/Pytype
+.mypy_cache/
+.pyre/
+.pytype/
+
+# HF/Datasets/Cache
+~/.cache/
+.cache/
+**/cache/
+**/datasets/
+
+# Generated
+tokenizer/*
+!tokenizer/README.md
+data/processed/*.jsonl
+out/
+runs/
+
+wandb/
